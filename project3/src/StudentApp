@@ -1,0 +1,34 @@
+import React, { Component } from 'react'
+
+export default class StudentApp extends Component {
+    constructor() {
+      Super();
+      this.state={
+        showGrades: false,
+        student:{
+            name:"Sruthi",
+            id:2500080253,
+            department: "AI&DS",
+            cgpa:"9.9",
+        }
+      };
+    }
+    toggleGrades=()=>{
+      this.setState({showGrades:!this.state.showGrades});
+    };
+  render() {
+     const{student, showGrades}=this.state;
+    return (
+      <div>
+        <div className='card'>
+          <h2>{Student.name}</h2>
+          <p><strong>ID:</strong>{student.id}</p>
+          <p><strong>Department</strong>{student.department}</p>
+        </div>
+      </div>
+    )
+  }
+}
+    )
+  }
+}
